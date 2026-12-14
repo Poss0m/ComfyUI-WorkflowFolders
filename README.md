@@ -20,7 +20,7 @@ Choose one of the following installation methods.
 3. Clone the repository:
 
    ```bash
-   git clone https://github.com/GoldVinyl/ComfyUI-WorkflowFolders.git
+   git clone https://github.com/Poss0m/ComfyUI-WorkflowFolders.git
    ```
 
 ### Option 2: ComfyUI Manager
@@ -31,7 +31,7 @@ Choose one of the following installation methods.
 4. Paste the following repository URL:
 
    ```text
-   https://github.com/GoldVinyl/ComfyUI-WorkflowFolders
+   https://github.com/Poss0m/ComfyUI-WorkflowFolders
    ```
 
 5. Confirm the installation and wait for it to finish.
