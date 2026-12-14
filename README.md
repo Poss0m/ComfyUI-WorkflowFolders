@@ -6,12 +6,45 @@ Organize saved JSON workflows directly in ComfyUI’s built-in **Workflows → B
 
 ## Installation
 
-1. On GitHub, select **Code → Download ZIP**.
-2. Extract the archive into your ComfyUI installation’s `custom_nodes` directory. Rename the extracted folder to `ComfyUI-WorkflowFolders`.
-3. Check that `custom_nodes/ComfyUI-WorkflowFolders/__init__.py` and `custom_nodes/ComfyUI-WorkflowFolders/web/main.js` exist.
-4. Restart ComfyUI and hard-refresh the browser with **Ctrl+F5**. Open **Workflows** with **W**.
+Choose one of the following installation methods.
 
-For updates, replace the existing extension folder. Keep only one copy installed.
+### Option 1: Git Clone (Manual)
+
+1. Open a terminal or command prompt.
+2. Navigate to your ComfyUI `custom_nodes` directory:
+
+   ```bash
+   cd /path/to/ComfyUI/custom_nodes
+   ```
+
+3. Clone the repository:
+
+   ```bash
+   git clone https://github.com/GoldVinyl/ComfyUI-WorkflowFolders.git
+   ```
+
+### Option 2: ComfyUI Manager
+
+1. Open **ComfyUI Manager**.
+2. Open **Custom Nodes Manager**.
+3. Click **Install from Git**.
+4. Paste the following repository URL:
+
+   ```text
+   https://github.com/GoldVinyl/ComfyUI-WorkflowFolders
+   ```
+
+5. Confirm the installation and wait for it to finish.
+
+### After Installation
+
+1. Restart ComfyUI.
+2. Hard-refresh your browser using **Ctrl + F5**.
+3. Open the **Workflows** sidebar using **W**.
+
+The extension should now be available under **Workflows → Browse**.
+
+**Note:** No additional Python packages or build steps are required. To update a manual Git installation, navigate into the extension directory and run `git pull`. Only install one copy of the extension.
 
 > **Back up your workflows before organizing them.** Moves and renames change real files in the current user’s workflows directory. Save any edits in other browser sessions and close affected tabs there first.
 
@@ -52,5 +85,4 @@ Back up important workflows. The extension rejects existing destinations and ski
 Written by GPT-6.3 Astra Medium
 
 ## License
-
 [MIT](LICENSE)
