@@ -47,6 +47,10 @@ For self-hosted ComfyUI. Tested in Chromium with frontend 1.61.20, the extension
 
 Back up important workflows. The extension rejects existing destinations and skips hidden paths and symbolic links. Refresh Workflows after external changes. To uninstall, remove the extension folder and restart. The folders and files stay in place.
 
+
+## More
+Written by GPT-6.3 Astra Medium
+
 ## License
 
 [MIT](LICENSE)
