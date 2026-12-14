@@ -4,6 +4,12 @@ Organize saved JSON workflows directly in ComfyUI’s built-in **Workflows → B
 
 **Version 3.2** · No extra Python packages or build step required.
 
+## Preview
+
+<p align="center">
+  <img src="workflow-folders-example.png" alt="ComfyUI Workflows sidebar showing organized workflow folders and the New folder button" width="650">
+</p>
+
 ## Installation
 
 Choose one of the following installation methods.
